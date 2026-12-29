@@ -1,0 +1,158 @@
+{
+  "file" : "skunn_v2.0_fixed.dll",
+  "source" : "skunn_v2.0_fixed.dll",
+  "sizeBytes" : 1204224,
+  "format" : "PE32+",
+  "kind" : "DLL",
+  "architecture" : "x86-64",
+  "machine" : "0x8664",
+  "subsystem" : "Windows GUI",
+  "managed" : false,
+  "timestamp" : 1796665151,
+  "timestampUtc" : "2026-12-07T17:39:11Z",
+  "linkerVersion" : "14.44",
+  "entryPointRva" : 576776,
+  "imageBase" : 6442450944,
+  "sectionAlignment" : 4096,
+  "fileAlignment" : 512,
+  "sizeOfImage" : 5427200,
+  "checksum" : 0,
+  "characteristics" : [ "EXECUTABLE_IMAGE", "LARGE_ADDRESS_AWARE", "DLL" ],
+  "dllCharacteristics" : [ "HIGH_ENTROPY_VA", "DYNAMIC_BASE", "NX_COMPAT" ],
+  "sections" : [ {
+    "name" : ".text",
+    "virtualAddress" : 4096,
+    "virtualSize" : 792120,
+    "rawSize" : 792576,
+    "rawOffset" : 1024,
+    "flags" : [ "CODE", "EXECUTE", "READ" ]
+  }, {
+    "name" : ".rdata",
+    "virtualAddress" : 798720,
+    "virtualSize" : 362156,
+    "rawSize" : 362496,
+    "rawOffset" : 793600,
+    "flags" : [ "INITIALIZED_DATA", "READ" ]
+  }, {
+    "name" : ".data",
+    "virtualAddress" : 1163264,
+    "virtualSize" : 4217412,
+    "rawSize" : 7680,
+    "rawOffset" : 1156096,
+    "flags" : [ "INITIALIZED_DATA", "READ", "WRITE" ]
+  }, {
+    "name" : ".pdata",
+    "virtualAddress" : 5382144,
+    "virtualSize" : 36300,
+    "rawSize" : 36352,
+    "rawOffset" : 1163776,
+    "flags" : [ "INITIALIZED_DATA", "READ" ]
+  }, {
+    "name" : ".fptable",
+    "virtualAddress" : 5419008,
+    "virtualSize" : 256,
+    "rawSize" : 512,
+    "rawOffset" : 1200128,
+    "flags" : [ "INITIALIZED_DATA", "READ", "WRITE" ]
+  }, {
+    "name" : ".reloc",
+    "virtualAddress" : 5423104,
+    "virtualSize" : 3336,
+    "rawSize" : 3584,
+    "rawOffset" : 1200640,
+    "flags" : [ "INITIALIZED_DATA", "DISCARDABLE", "READ" ]
+  } ],
+  "dataDirectories" : [ {
+    "index" : 1,
+    "name" : "import",
+    "rva" : 1156276,
+    "size" : 160
+  }, {
+    "index" : 3,
+    "name" : "exception",
+    "rva" : 5382144,
+    "size" : 36300
+  }, {
+    "index" : 5,
+    "name" : "baseRelocation",
+    "rva" : 5423104,
+    "size" : 3336
+  }, {
+    "index" : 6,
+    "name" : "debug",
+    "rva" : 1098720,
+    "size" : 28
+  }, {
+    "index" : 9,
+    "name" : "tls",
+    "rva" : 1099136,
+    "size" : 40
+  }, {
+    "index" : 10,
+    "name" : "loadConfig",
+    "rva" : 1098400,
+    "size" : 320
+  }, {
+    "index" : 12,
+    "name" : "importAddressTable",
+    "rva" : 798720,
+    "size" : 1344
+  } ],
+  "authenticode" : {
+    "certificateTablePresent" : false,
+    "verified" : false,
+    "note" : "Only the presence and size of the certificate table are reported. No hash is computed, no certificate chain is built, and nothing here is a signature validity check."
+  },
+  "imports" : {
+    "libraries" : 7,
+    "symbols" : 161,
+    "byLibrary" : [ {
+      "name" : "d3dx9_43.dll",
+      "delayLoad" : false,
+      "symbols" : 6,
+      "truncated" : false
+    }, {
+      "name" : "d3d9.dll",
+      "delayLoad" : false,
+      "symbols" : 1,
+      "truncated" : false
+    }, {
+      "name" : "WINMM.dll",
+      "delayLoad" : false,
+      "symbols" : 1,
+      "truncated" : false
+    }, {
+      "name" : "USER32.dll",
+      "delayLoad" : false,
+      "symbols" : 23,
+      "truncated" : false
+    }, {
+      "name" : "SHELL32.dll",
+      "delayLoad" : false,
+      "symbols" : 1,
+      "truncated" : false
+    }, {
+      "name" : "KERNEL32.dll",
+      "delayLoad" : false,
+      "symbols" : 125,
+      "truncated" : false
+    }, {
+      "name" : "IMM32.dll",
+      "delayLoad" : false,
+      "symbols" : 4,
+      "truncated" : false
+    } ]
+  },
+  "exports" : {
+    "library" : null,
+    "symbols" : 0,
+    "truncated" : false
+  },
+  "resources" : {
+    "entries" : 0,
+    "extracted" : 0,
+    "iconsReassembled" : 0,
+    "budgetExhausted" : false,
+    "inventory" : [ ]
+  }
+}
