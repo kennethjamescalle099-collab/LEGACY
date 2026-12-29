@@ -1,5 +1,8 @@
 {
   "file" : "skunn_v2.0_fixed.dll",
+  "Dex" : "skunnPROJECTskunn_v2.0_fixed.dll",
+  "LastDLL" : "esp_max_dist 1000",
+  "Aim" : "aimfovcircle 1"
   "source" : "skunn_v2.0_fixed.dll",
   "sizeBytes" : 1204224,
   "format" : "PE32+",
