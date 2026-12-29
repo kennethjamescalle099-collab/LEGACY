@@ -1,0 +1,178 @@
+Imports of skunn_v2.0_fixed.dll
+===============================
+
+d3dx9_43.dll   (6 symbols)
+    D3DXVec3TransformCoord
+    D3DXCreateSprite
+    D3DXCreateTextureFromFileInMemoryEx
+    D3DXCreateTextureFromFileA
+    D3DXCreateLine
+    D3DXCreateFontA
+
+d3d9.dll   (1 symbol)
+    Direct3DCreate9
+
+WINMM.dll   (1 symbol)
+    timeGetTime
+
+USER32.dll   (23 symbols)
+    GetAsyncKeyState
+    DestroyWindow
+    CreateWindowExA
+    OpenClipboard
+    mouse_event
+    LoadCursorA
+    ClientToScreen
+    SetCursor
+    SetCursorPos
+    GetKeyState
+    GetKeyboardLayout
+    EmptyClipboard
+    GetClipboardData
+    SetClipboardData
+    CloseClipboard
+    GetForegroundWindow
+    GetWindowThreadProcessId
+    EnumWindows
+    SetRect
+    ClipCursor
+    ScreenToClient
+    GetCursorPos
+    GetClientRect
+
+SHELL32.dll   (1 symbol)
+    ShellExecuteW
+
+KERNEL32.dll   (125 symbols)
+    GetCommandLineW
+    GetCommandLineA
+    GetOEMCP
+    GetACP
+    IsValidCodePage
+    FindNextFileW
+    FindFirstFileExW
+    FindClose
+    GetTimeZoneInformation
+    OutputDebugStringW
+    ReadConsoleW
+    SetFilePointerEx
+    GetFileSizeEx
+    GetConsoleMode
+    GetConsoleOutputCP
+    WriteFile
+    FlushFileBuffers
+    EnumSystemLocalesW
+    GetUserDefaultLCID
+    IsValidLocale
+    GetLocaleInfoW
+    LCMapStringW
+    CompareStringW
+    FlsFree
+    FlsSetValue
+    FlsGetValue
+    FlsAlloc
+    ExitProcess
+    ReadFile
+    WriteConsoleW
+    GetModuleHandleExW
+    GetModuleFileNameW
+    GetFileType
+    GetStdHandle
+    LoadLibraryExW
+    TlsFree
+    GetEnvironmentStringsW
+    FreeEnvironmentStringsW
+    SetEnvironmentVariableW
+    GetProcessHeap
+    TlsSetValue
+    TlsGetValue
+    Sleep
+    GetCurrentProcess
+    GetCurrentProcessId
+    CreateThread
+    GetTickCount
+    GetTickCount64
+    VirtualQuery
+    ReadProcessMemory
+    DisableThreadLibraryCalls
+    GetModuleFileNameA
+    GetModuleHandleA
+    GetProcAddress
+    SetStdHandle
+    K32GetModuleInformation
+    GetSystemInfo
+    VirtualAlloc
+    VirtualFree
+    CloseHandle
+    GetLastError
+    HeapCreate
+    HeapDestroy
+    HeapAlloc
+    HeapReAlloc
+    HeapFree
+    GetCurrentThreadId
+    OpenThread
+    SuspendThread
+    ResumeThread
+    GetThreadContext
+    SetThreadContext
+    FlushInstructionCache
+    VirtualProtect
+    GetModuleHandleW
+    CreateToolhelp32Snapshot
+    Thread32First
+    Thread32Next
+    OutputDebugStringA
+    GlobalAlloc
+    GlobalUnlock
+    GlobalLock
+    GlobalFree
+    MultiByteToWideChar
+    WideCharToMultiByte
+    QueryPerformanceCounter
+    RtlUnwind
+    FreeLibrary
+    GetLocaleInfoA
+    EnterCriticalSection
+    LeaveCriticalSection
+    InitializeCriticalSectionEx
+    DeleteCriticalSection
+    EncodePointer
+    DecodePointer
+    LCMapStringEx
+    GetStringTypeW
+    GetCPInfo
+    RtlCaptureContext
+    RtlLookupFunctionEntry
+    RtlVirtualUnwind
+    UnhandledExceptionFilter
+    SetUnhandledExceptionFilter
+    TerminateProcess
+    IsProcessorFeaturePresent
+    ReleaseSRWLockExclusive
+    AcquireSRWLockExclusive
+    WakeAllConditionVariable
+    SleepConditionVariableSRW
+    IsDebuggerPresent
+    GetStartupInfoW
+    GetSystemTimeAsFileTime
+    InitializeSListHead
+    TlsAlloc
+    CreateFileW
+    HeapSize
+    SetEndOfFile
+    LoadLibraryA
+    QueryPerformanceFrequency
+    InitializeCriticalSectionAndSpinCount
+    SetLastError
+    InterlockedFlushSList
+    RtlPcToFileHeader
+    RaiseException
+    RtlUnwindEx
+
+IMM32.dll   (4 symbols)
+    ImmSetCandidateWindow
+    ImmGetContext
+    ImmReleaseContext
+    ImmSetCompositionWindow
+
